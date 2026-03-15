@@ -1,7 +1,3 @@
-# Privacy Policy — Arc Copy URL
-
-**Last updated:** March 15, 2026
-
 ## Overview
 
 Arc Copy URL is a Chrome extension that copies the current tab's URL to your clipboard via a keyboard shortcut. It is designed with privacy in mind and operates entirely locally on your device.
